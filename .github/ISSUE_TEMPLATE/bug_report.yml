@@ -1,0 +1,31 @@
+name: Bug report
+description: "Something in Nations doesn't work as it should"
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for reporting a problem with Nations. Please check first that nobody has reported it already."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Say what you did just before it, step by step if you can.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Version of Nations"
+    validations:
+      required: true
+  - type: input
+    id: neoforge
+    attributes:
+      label: NeoForge version, and the modpack if you use one
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or crash report
+      description: Attach latest.log or the crash report. Check it for your user name and server addresses first.
